@@ -216,3 +216,9 @@ These images come from the Material Design 3 web app running natively on Windows
 ![Storage manager in the light theme listing both disks with resize, clone and attach actions](evidence/lang-gui-remake/real/light-storage.png)
 
 ![New machine form at 375 pixels with the bottom navigation bar](evidence/lang-gui-remake/real/narrow-create.png)
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `LICENSE`.
